@@ -11,10 +11,11 @@ Feiere die größten Feste, die du dir nur vorstellen kannst und sorge dafür, d
 
 * Braue alkoholische Getränke, die betrunken machen
 * Betrunkene werden Torkeln, der Chat wird beeinflusst, Effekte und mehr
+* Wache nach einer langen Nacht beim /home auf
+* Minderqualitativ gebraute Getränke haben Nachteile wie starken Kater
 * Brauvorgang mit versch. Schritten wie Gären, Destillieren, Fassreifen
 * Verfeinere die Qualität, bis die Getränke perfekt sind
-* Meistere die schwierigsten Getränke
-* Minderqualitativ gebraute Getränke haben Nachteile wie starken Kater
+* Meistere das brauen selbst der schwierigsten Getränke
 * Erstelle eigene Rezepte mit Zutaten, Eigenschaften und Herstellung
 * Konfigurierbare Chatbeeinflussung
 

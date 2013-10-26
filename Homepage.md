@@ -9,10 +9,11 @@ Celebrate the biggest feasts you can imagine and always keep the cheerful athmos
 
 * Brew alcoholic Drinks, that actually can make you drunk
 * Drunk people will stagger, the chat is influenced, effects and more
+* Wake up at /home after a long night of drinking
+* Lower quality brewed drinks have downsides like hangover
 * Process of brewing with different steps like fermenting, distilling, aging
 * Refine the quality, until the Drinks are perfect
 * Master the brewing of even the most difficult Drinks
-* Lower quality brewed drinks have downsides like hangover
 * Create your own Recipes including ingredients, properties and creation process
 * Configurable influence on the chat
 

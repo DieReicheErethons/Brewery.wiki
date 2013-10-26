@@ -5,7 +5,7 @@
  
 Die Config.yml wird beim Serverstart erstellt.
 
-*Vor der ersten Releaseversion sollte nach jedem Update die Config.yml gelöscht und damit neu generiert werden!*
+***Deutsche Sprachdaten herunterladen:*** [de.zip](https://dl.dropboxusercontent.com/u/16240159/Minecraft/Downloads/de.zip)
 
 ### Data.yml
 

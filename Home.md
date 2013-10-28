@@ -7,4 +7,4 @@ Welcome to the Brewery wiki!
 
 ***
 
-[**Changelog**](changelog)
+[**Changelog**](wiki/changelog)

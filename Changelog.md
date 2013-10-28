@@ -1,10 +1,15 @@
-### v0.5.1
+### v1.0.0 <sub><sup>27.10.2013</sub></sup>
+
+* NEW: Added multilanguage-support (en/de)
+* NEW: Config-option: "logRealChat"
+
+### v0.5.1 <sub><sup>09.09.2013</sub></sup>
 
 * Disabled Debug Messages
 
 Add 'debug: true' to the config if you want to enable them
 
-### V0.5
+### V0.5 <sub><sup>07.09.2013</sub></sup>
 
 Many Changes to the Potions:
 
@@ -24,6 +29,6 @@ Many Changes to the Potions:
 
 Old Config and Data Files will not work anymore, as they have changed in this Version!
 
-### V0.4
+### V0.4 <sub><sup>30.07.2013</sub></sup>
 
 First Beta Release!

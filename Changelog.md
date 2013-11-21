@@ -1,3 +1,13 @@
+### v1.1.0 <sub><sup>21.11.2013</sub></sup>
+
+* NEW: Config Updater, will update the config to the newest version
+* NEW: Distort Settings:
+  * Distort Certain Commands
+  * Distort Text written on a Sign
+  * Do Not Distort Text written between configured letters
+* REMOVED: Vault. Now uses default Bukkit Permission handling
+* NEW: Permissions to bypass certain Events, like getting kicked on overdrinking
+
 ### v1.0.0 <sub><sup>27.10.2013</sub></sup>
 
 * NEW: Added multilanguage-support (en/de)

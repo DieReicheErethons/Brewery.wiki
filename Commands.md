@@ -73,4 +73,12 @@
   <tr>
     <td>brewery.cmd.reload</td><td>Reload</td><td>Reload config</td>
   </tr>
+  <tr>
+    <td>brewery.bypass.logindeny</td><td></td><td>Can always login, even with extreme drunkeness</td>
+  </tr>
+  <tr>
+    <td>brewery.bypass.overdrink</td><td></td><td>Will despite config-setting not be kicked on overdrink</td>
+  </tr>
+    <td>brewery.bypass.teleport</td><td></td><td>Will despite config-setting not be teleported on login</td>
+  </tr>
 </table>

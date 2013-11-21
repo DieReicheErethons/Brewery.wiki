@@ -1,4 +1,3 @@
-
 <table>
   <tr>
     <th>Befehl</th><th>Beschreibung</th>
@@ -73,5 +72,13 @@
   </tr>
   <tr>
     <td>brewery.cmd.reload</td><td>Reload</td><td>Config neuladen</td>
+  </tr>
+  <tr>
+    <td>brewery.bypass.logindeny</td><td></td><td>Kann sich auch bei stärkster Trunkenheit einloggen</td>
+  </tr>
+  <tr>
+    <td>brewery.bypass.overdrink</td><td></td><td>Wird trotz Config-Einstellung beim Übertrinken nicht gekickt</td>
+  </tr>
+    <td>brewery.bypass.teleport</td><td></td><td>Wird trotz Config-Einstellung beim Login nicht teleportiert</td>
   </tr>
 </table>

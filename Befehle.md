@@ -43,6 +43,8 @@
   </tr>
 </table>
 
+**Wenn WoldEdit installiert ist und es einen Konflikt mit dem /br Befehl gibt, kann auch /brew oder /brewery genutzt werden!**
+
 ## Permissions
 
 <table>

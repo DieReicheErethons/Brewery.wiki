@@ -48,7 +48,8 @@ Zapfhahn (Zaun) und Schild "Fass" anbringen:
 
 ![](https://dl.dropboxusercontent.com/u/16240159/Minecraft/Pictures/gr2.png)
 
-Meldung "Fass wurde erfolgreich erstellt" sollte erscheinen
+Meldung "Fass wurde erfolgreich erstellt" sollte erscheinen  
+Das Schild am großen Fass kann nach dem erstellen wieder entfernt werden.
 
 ------
 

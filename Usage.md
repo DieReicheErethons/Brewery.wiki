@@ -31,9 +31,9 @@ A barrel is needed for aging. It can be build in two ways:
 
 ![](https://dl.dropboxusercontent.com/u/16240159/Minecraft/Pictures/kl1.png)
 
-Sign "Barrel" on the lower right side:
+Place a Sign on the lower right side and write "Barrel" in the upper Line:
 
-![](https://dl.dropboxusercontent.com/u/16240159/Minecraft/Pictures/kl2.png)
+![](https://dl.dropboxusercontent.com/u/16240159/Minecraft/Pictures/kl2eng.png)
 
 Message "Barrel created" should appear
 
@@ -44,11 +44,12 @@ Message "Barrel created" should appear
 
 ![](https://dl.dropboxusercontent.com/u/16240159/Minecraft/Pictures/gr1.png)
 
-Spigot (Fence) and Sign "Barrel" attached:
+Attach a Spigot (Fence) and a Sign that has "Barrel" written on the first Line:
 
-![](https://dl.dropboxusercontent.com/u/16240159/Minecraft/Pictures/gr2.png)
+![](https://dl.dropboxusercontent.com/u/16240159/Minecraft/Pictures/gr2eng.png)
 
-Message "Barrel created" should appear
+Message "Barrel created" should appear  
+You may remove the Sign from the Big Barrel after creating it.
 
 ------
 

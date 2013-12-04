@@ -43,6 +43,8 @@
   </tr>
 </table>
 
+**If you have WorldEdit installed and it conflicts with the command /br, it is possible to use /brew or /brewery instead!**
+
 ## Permissions
 
 <table>

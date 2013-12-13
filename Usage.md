@@ -16,6 +16,8 @@ Step one consists of Fermenting the fresh Ingredients.
 4. Wait while they Ferment
 5. Fill in glass bottles
 
+Use a clock on a cauldron, if you want to know the time the ingredients have been fermenting.
+
 ### Distilling
 
 1. Put Bottle with ferment into the brewing stand

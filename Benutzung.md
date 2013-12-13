@@ -16,6 +16,8 @@ Schritt 1 besteht aus dem Gähren/Fermentieren der Zutaten.
 4. Gähren lassen
 5. In Glasflaschen abfüllen
 
+Mit einer Uhr kann durch Rechtsklick auf einen Cauldron die Zeit abgelesen werden, die die Zutaten bereits gähren.
+
 ### Destillieren
 
 1. Flasche mit Ferment in den Braustand

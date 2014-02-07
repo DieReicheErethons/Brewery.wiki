@@ -21,7 +21,7 @@ Mit einer Uhr kann durch Rechtsklick auf einen Cauldron die Zeit abgelesen werde
 ### Destillieren
 
 1. Flasche mit Ferment in den Braustand
-2. Glowstone als Filter oben in den Braustand (Der Filter wird nicht verbraucht)
+2. Glowstone Staub als Filter oben in den Braustand (Der Filter wird nicht verbraucht)
 
 ### Reifen
 

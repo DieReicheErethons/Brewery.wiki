@@ -20,8 +20,8 @@ Use a clock on a cauldron, if you want to know the time the ingredients have bee
 
 ### Distilling
 
-1. Put Bottle with ferment into the brewing stand
-2. Put Glowstonedust as filter on top into the brewing stand (The filter will not be consumed)
+1. Put the bottle with ferment into the brewing stand
+2. Put glowstone dust as filter on top into the brewing stand (The filter will not be consumed)
 
 ### Aging
 

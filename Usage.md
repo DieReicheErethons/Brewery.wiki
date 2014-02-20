@@ -81,6 +81,6 @@ The Amount of Alcohol inside the Brew will be applied to the player when drinkin
 
 After drinking it takes a while until the alcohol is completely gone. During that time the alcohol level is steadily decreasing. Also it can be decreased through consuming of items defined in the config.
 
-* When logging off extremely drunk, it may happen that, if the player loggs back in after a while, he may find himself at an completely unknown Place in the middle of nowhere having no idea how he got there.
+* When logging off extremely drunk, it may happen that, if the player logs back in after a while, he may find himself at an completely unknown Place in the middle of nowhere having no idea how he got there.
 * But if he loggs back in after some hours or next morning, he will find himself at /home, again without any memories.
 * Also if the Alcohol was not of best quality, the player may face some bad type of hangover (slowness and hunger).

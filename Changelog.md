@@ -1,3 +1,6 @@
+### v1.1.1 <sub><sup>22.12.2013</sub></sup>
+* FIXED: Barrel Duplication Bug
+
 ### v1.1.0 <sub><sup>21.11.2013</sub></sup>
 
 * NEW: Config Updater, will update the config to the newest version

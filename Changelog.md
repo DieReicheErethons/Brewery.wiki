@@ -1,3 +1,22 @@
+### v1.2 <sub><sup>07.05.2014</sub></sup>
+* NEW: Metrics by Hidendra
+* NEW: Better Plugin Compatibility
+* NEW: Support for the following plugins:
+  * LWC
+  * WorldGuard
+  * LogBlock
+  * GriefPrevention
+* NEW: Open Barrels by clicking on any of its blocks (configurable)
+* NEW: Items drop instantly when breaking any block of the barrel
+* NEW: Reworked permissions, giving brewery.user by default
+* NEW: Added some new permissions for barrels and cauldrons
+* FIXED: Hopper can not collect puke items anymore
+* FIXED: Some characters in chat crashed the Chat distortion
+* FIXED: Barrel Inventory Name is now localized
+* FIXED: Empty Buckets are returned when using them as ingredients
+* FIXED: Blocks sometimes could not be added to the cauldron in 1.7
+* UPDATE: English language file was updated
+
 ### v1.1.1 <sub><sup>22.12.2013</sub></sup>
 * FIXED: Barrel Duplication Bug
 

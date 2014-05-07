@@ -31,8 +31,8 @@ The Group `brewery.user` is the default Group and given to all Players. Included
 | _Everything from brewery.user_ |  |
 | _Everything from brewery.mod_ |  |
 | brewery.cmd.info | Information about your own drunkeness | _cmd:_ `Info`
-| brewery.cmd.infoOther | Information about the drunkeness of [Player] | _cmd:_ `Info [Spieler]`
-| brewery.cmd.player | Set Player-values | _cmd:_ `[Spieler] *`
+| brewery.cmd.infoOther | Information about the drunkeness of [Player] | _cmd:_ `Info [Player]`
+| brewery.cmd.player | Set Player-values | _cmd:_ `[Player] *`
 | brewery.cmd.wakeup | Setzen, Überprüfen und Entfernen von Aufwachpunkten | cmd: `Wakeup *`
 | brewery.cmd.copy | Copy Potions | _cmd:_ `Copy`
 | brewery.cmd.delete | Delete Potions | _cmd:_ `Delete`

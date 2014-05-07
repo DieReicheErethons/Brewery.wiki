@@ -3,7 +3,7 @@
 - [Installation](https://github.com/DieReicheErethons/Brewery/wiki/InstallationEN)
 - [Configuration](https://github.com/DieReicheErethons/Brewery/wiki/Configuration)
 - [Commands](https://github.com/DieReicheErethons/Brewery/wiki/Commands)
-- [Permissions](https://github.com/DieReicheErethons/Brewery/wiki/Permissions)
+- [Permissions](https://github.com/DieReicheErethons/Brewery/wiki/PermissionsEN)
 - [Usage](https://github.com/DieReicheErethons/Brewery/wiki/Usage)
 
 -
@@ -13,5 +13,5 @@
 - [Installation](https://github.com/DieReicheErethons/Brewery/wiki/Installation)
 - [Konfiguration](https://github.com/DieReicheErethons/Brewery/wiki/Konfiguration)
 - [Befehle](https://github.com/DieReicheErethons/Brewery/wiki/Befehle)
-- [Permissions](https://github.com/DieReicheErethons/Brewery/wiki/PermissionsEN)
+- [Permissions](https://github.com/DieReicheErethons/Brewery/wiki/Permissions)
 - [Benutzung](https://github.com/DieReicheErethons/Brewery/wiki/Benutzung)

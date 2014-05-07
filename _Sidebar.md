@@ -1,17 +1,17 @@
 **[Home](https://github.com/DieReicheErethons/Brewery/wiki)**
 
-* [Changelog](https://github.com/DieReicheErethons/Brewery/wiki/changelog)
+* [Changelog](wiki/changelog)
 * [Source](https://github.com/DieReicheErethons/Brewery)  
 * [Issues](https://github.com/DieReicheErethons/Brewery/issues?state=open)  
 * [Releases](https://github.com/DieReicheErethons/Brewery/releases)  
 
 ###  English:
-- **[Overview](https://github.com/DieReicheErethons/Brewery/wiki/Homepage)**
-- [Installation](https://github.com/DieReicheErethons/Brewery/wiki/InstallationEN)
-- [Configuration](https://github.com/DieReicheErethons/Brewery/wiki/Configuration)
-- [Commands](https://github.com/DieReicheErethons/Brewery/wiki/Commands)
-- [Permissions](https://github.com/DieReicheErethons/Brewery/wiki/PermissionsEN)
-- [Usage](https://github.com/DieReicheErethons/Brewery/wiki/Usage)
+- **[Overview](wiki/Homepage)**
+- [Installation](wiki/InstallationEN)
+- [Configuration](wiki/Configuration)
+- [Commands](wiki/Commands)
+- [Permissions](wiki/PermissionsEN)
+- [Usage](wiki/Usage)
 
 -
 

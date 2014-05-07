@@ -1,6 +1,6 @@
 **[Home](https://github.com/DieReicheErethons/Brewery/wiki)**
 
-* [Changelog](wiki/changelog)
+* [Changelog](changelog)
 * [Source](https://github.com/DieReicheErethons/Brewery)  
 * [Issues](https://github.com/DieReicheErethons/Brewery/issues?state=open)  
 * [Releases](https://github.com/DieReicheErethons/Brewery/releases)  

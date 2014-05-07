@@ -19,14 +19,17 @@ Celebrate the biggest feasts you can imagine and always keep the cheerful athmos
 
 ###More Information
 
-* [**Installation**](https://github.com/DieReicheErethons/Brewery/wiki/InstallationEN)  
+* [**Installation**](InstallationEN)  
 Steps needed for the Installation
 
-* [**Configuration**](https://github.com/DieReicheErethons/Brewery/wiki/Configuration)  
+* [**Configuration**](Configuration)  
 The Settings and Recipes that can be found in the config.yml
 
-* [**Commands**](https://github.com/DieReicheErethons/Brewery/wiki/Commands)  
-Commands and Permissions for Brewery
+* [**Commands**](Commands)  
+Commands for Brewery
 
-* [**Usage**](https://github.com/DieReicheErethons/Brewery/wiki/Usage)  
+* [**Permissions**](PermissionsEN)  
+Permissions for Brewery
+
+* [**Usage**](Usage)  
 Brewing, Distilling, Aging and Drinking of Potions

@@ -1,3 +1,10 @@
+**[Home](https://github.com/DieReicheErethons/Brewery/wiki)**
+
+* [Changelog](https://github.com/DieReicheErethons/Brewery/wiki/changelog)
+* [Source](https://github.com/DieReicheErethons/Brewery)  
+* [Issues](https://github.com/DieReicheErethons/Brewery/issues?state=open)  
+* [Releases](https://github.com/DieReicheErethons/Brewery/releases)  
+
 ###  English:
 - **[Overview](https://github.com/DieReicheErethons/Brewery/wiki/Homepage)**
 - [Installation](https://github.com/DieReicheErethons/Brewery/wiki/InstallationEN)

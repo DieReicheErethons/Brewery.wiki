@@ -2,9 +2,12 @@ Welcome to the Brewery wiki!
 
 **Choose a Language:**
 
-[**English**](https://github.com/DieReicheErethons/Brewery/wiki/Homepage)  
-[**Deutsch**](https://github.com/DieReicheErethons/Brewery/wiki/Hauptseite)
+[**English**](wiki/Homepage)  
+[**Deutsch**](wiki/Hauptseite)
 
 ***
 
-[**Changelog**](wiki/changelog)
+[**Source**](https://github.com/DieReicheErethons/Brewery)  
+[**Changelog**](wiki/changelog)  
+[**Issues**](https://github.com/DieReicheErethons/Brewery/issues?state=open)  
+[**Releases**](https://github.com/DieReicheErethons/Brewery/releases) 

@@ -21,14 +21,17 @@ Feiere die größten Feste, die du dir nur vorstellen kannst und sorge dafür, d
 
 ###Weitere Informationen
 
-* [**Installation**](https://github.com/DieReicheErethons/Brewery/wiki/Installation)  
+* [**Installation**](Installation)  
 Die Schritte die zur Installation nötig sind
 
-* [**Konfiguration**](https://github.com/DieReicheErethons/Brewery/wiki/Konfiguration)  
+* [**Konfiguration**](Konfiguration)  
 Die Einstellungen/Rezepte die in der Config.yml gefunden werden
 
-* [**Befehle**](https://github.com/DieReicheErethons/Brewery/wiki/Befehle)  
-Befehle und Rechte für Brewery
+* [**Befehle**](Befehle)  
+Befehle für Brewery
 
-* [**Benutzung**](https://github.com/DieReicheErethons/Brewery/wiki/Benutzung)  
+* [**Permissions**](Permissions)  
+Rechte für Brewery
+
+* [**Benutzung**](Benutzung)  
 Brauen, Destillieren, Reifung und Trinken von Getränken

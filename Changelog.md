@@ -15,7 +15,7 @@
 * FIXED: Barrel Inventory Name is now localized
 * FIXED: Empty Buckets are returned when using them as ingredients
 * FIXED: Blocks sometimes could not be added to the cauldron in 1.7
-* UPDATE: English language file was updated
+* UPDATE: English language file was updated (Thanks to hellphish @ dev.bukkit.org)
 
 ### v1.1.1 <sub><sup>22.12.2013</sub></sup>
 * FIXED: Barrel Duplication Bug

@@ -1,3 +1,17 @@
+### v1.3 <sub><sup>04.09.2014</sub></sup>
+* NEW: Player UUID support
+* NEW: Item Data/Damage Value support in Recipes
+* NEW: Brew Potioneffects much more configurable
+* NEW: Performance Improvements
+* NEW: 1.7 Woodtypes added to config description
+* STILL: Backwards compatibility to older Minecraft versions
+* FIXED: Worldedit compatibility by removing /br, use /brew
+* FIXED: Better description for some config entries
+* NEW: Commands added (see Wiki for full description):
+  * /brew persist -  Persistence to copy potions or use with other Plugins
+  * /brew static -  Make a brewed potion unchangeable
+  * /brew create -  Simply create a potion without any brewing
+
 ### v1.2 <sub><sup>07.05.2014</sub></sup>
 * NEW: Metrics by Hidendra
 * NEW: Better Plugin Compatibility

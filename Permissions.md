@@ -36,6 +36,9 @@ Die Gruppe `brewery.user` ist die Standard Gruppe und wird an alle Spieler verge
 | brewery.cmd.wakeup | Setzen, Überprüfen und Entfernen von Aufwachpunkten | cmd: `Wakeup *`
 | brewery.cmd.copy | Kopieren von Tränken per Command | _cmd:_ `Copy`
 | brewery.cmd.delete | Entfernen von Tränken per Command | _cmd:_ `Delete`
+| brewery.cmd.create | Erstellen von Tränken per Command | _cmd:_ `Create`
+| brewery.cmd.persist | Trank persistent machen | _cmd:_ `Persist`
+| brewery.cmd.static | Trank unveränderlich machen | _cmd:_ `Static`
 | brewery.cmd.reload | Config neuladen | _cmd:_ `Reload`
 |  |  |
 |  |  |

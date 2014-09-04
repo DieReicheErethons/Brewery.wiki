@@ -36,6 +36,9 @@ The Group `brewery.user` is the default Group and given to all Players. Included
 | brewery.cmd.wakeup | Setzen, Überprüfen und Entfernen von Aufwachpunkten | cmd: `Wakeup *`
 | brewery.cmd.copy | Copy Potions | _cmd:_ `Copy`
 | brewery.cmd.delete | Delete Potions | _cmd:_ `Delete`
+| brewery.cmd.create | Create Brews by command | _cmd:_ `Create`
+| brewery.cmd.persist | Make Brew persistent | _cmd:_ `Persist`
+| brewery.cmd.static | Make Brew static | _cmd:_ `Static`
 | brewery.cmd.reload | Reload config | _cmd:_ `Reload`
 |  |  |
 |  |  |

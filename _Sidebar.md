@@ -10,7 +10,7 @@
 - [Installation](InstallationEN)
 - [Configuration](Configuration)
 - [Commands](Commands)
-- [Permissions](wiki/PermissionsEN)
+- [Permissions](PermissionsEN)
 - [Usage](Usage)
 
 -

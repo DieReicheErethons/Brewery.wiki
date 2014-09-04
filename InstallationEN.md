@@ -1,9 +1,5 @@
-**Requires:**  
-Vault
-
 * Copy Brewery.jar into the plugins-folder
-* Make sure Vault is installed
-* Set Permissions
+* Optional: Set Permissions
 * Start the Server
 * Optional: Set Wakeup Points
  

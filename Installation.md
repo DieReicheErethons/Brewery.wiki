@@ -1,9 +1,5 @@
-**Voraussetzungen:**  
-Vault
-
 * Brewery.jar in den Plugins-Ordner kopieren
-* Sicherstellen das Vault installiert ist
-* Permissions festlegen
+* Optional Permissions festlegen
 * Server starten
 * Optional Aufwachpunkte festlegen
  

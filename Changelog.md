@@ -1,3 +1,14 @@
+### v1.3.1 <sub><sup>10.01.2015</sub></sup>
+* NEW: WorldGuard 6.0 Support, fixes the error when opening Barrels with WorldGuard 6.0 installed
+* STILL: WorldGuard 5.x Backwards compatibility
+* NEW: Update Checker
+  * Checks the Curseforge api for updates to Brewery once at serverstart
+  * If found, the log and Ops are notified
+  * Runs in an async thread, so it does not lock up the Server
+  * Can be disabled in the config
+* NEW: All Languages and config files now come packed with the Plugin
+* FIXED: Proper error Message if checking of supported protection plugins fails
+
 ### v1.3 <sub><sup>04.09.2014</sub></sup>
 * NEW: Player UUID support
 * NEW: Item Data/Damage Value support in Recipes

@@ -1,11 +1,12 @@
-### v1.4.2 <sub><sup>18.05.2016</sub></sup>
-* NEW: Support for Minecraft/CraftBukkit/Spigot 1.9.x
-  * Huge thanks to Sataniel98 and ProgrammerDan!
+### v1.4.2 <sub><sup>19.05.2016</sub></sup>
+* NEW: Support for **CraftBukkit/Spigot 1.9.x**
+  * Huge thanks to [@Sataniel98](https://github.com/Sataniel98) and [@ProgrammerDan](https://github.com/ProgrammerDan)!
   * Custom distilling process that imitates the old process in the brewing stand using glowstone dust
   * Potions were changed in 1.9 so the Color of Brews may look different
   * Potioneffects are now completely hidden from the Brew lore in 1.9, as they would otherwise show confusing effects
   * Finally here after a long time
 * NEW: Support for WorldGuard 6.1, LWC 4.5.0, GriefPrevention 14.6, LogBlock 1.94/1.10
+* STILL: Keeping support for CraftBukkit/Spigot 1.8.x, 1.7.x, 1.6.x and probably older
 
 ### v1.3.2 <sub><sup>16.03.2015</sub></sup>
 * NEW: Using Vault to find Items in recipes

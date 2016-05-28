@@ -1,3 +1,14 @@
+### v1.4.3 <sub><sup>28.05.2016</sub></sup>
+* NEW: Much better Error handling when reloading recipes.
+  * More help when a recipe fails to load
+  * Show the messages not only in the log but also to the player doing the /brew reload
+* NEW: Set the time until puke items despawn! Default is 1 minute.
+  * Also the item flow is a bit randomized to make it look better
+  * Puke items should now never be possible to be picked up, ever.
+* NEW: Updated some outdated config descriptions
+* REM: Removed the longer login deny when extremely drunk. No more waiting until logging back in!
+* FIXED: Ensure that the plugin keeps working once Minecraft 1.10 is out
+
 ### v1.4.2 <sub><sup>19.05.2016</sub></sup>
 * NEW: Support for **CraftBukkit/Spigot 1.9.x**
   * Huge thanks to [@Sataniel98](https://github.com/Sataniel98) and [@ProgrammerDan](https://github.com/ProgrammerDan)!

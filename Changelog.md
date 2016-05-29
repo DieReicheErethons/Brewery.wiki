@@ -1,3 +1,7 @@
+### v1.4.4 <sub><sup>30.05.2016</sub></sup>
+* FIXED: Applied wrong potion effect sometimes when drinking a brew in 1.9
+* FIXED: plugins/Brewery/configs/  (default configs) not updating
+
 ### v1.4.3 <sub><sup>28.05.2016</sub></sup>
 * NEW: Much better Error handling when reloading recipes.
   * More help when a recipe fails to load

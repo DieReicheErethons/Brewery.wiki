@@ -16,6 +16,8 @@ Step one consists of Fermenting the fresh Ingredients.
 4. Wait while they Ferment
 5. Fill in glass bottles
 
+![](http://i.imgur.com/1Dcln19.png)
+
 Use a clock on a cauldron, if you want to know the time the ingredients have been fermenting.
 
 ### Distilling
@@ -23,32 +25,29 @@ Use a clock on a cauldron, if you want to know the time the ingredients have bee
 1. Put the bottle with ferment into the brewing stand
 2. Put glowstone dust as filter on top into the brewing stand (The filter will not be consumed)
 
+![](http://i.imgur.com/RJKV9Xs.png)
+
 ### Aging
 
 A barrel is needed for aging. It can be build in two ways:
 
 **Small barrel**
 
-8 Wooden stairs build like this:
-
-![](https://dl.dropboxusercontent.com/u/16240159/Minecraft/Pictures/kl1.png)
+Use 8 wooden stairs to build a barrel shape.
 
 Place a Sign on the lower right side and write "Barrel" in the upper Line:
 
-![](https://dl.dropboxusercontent.com/u/16240159/Minecraft/Pictures/kl2eng.png)
+![](http://i.imgur.com/uIpCfxA.png)
 
-Message "Barrel created" should appear
+Message "Barrel created" should appear.
 
 
 **Big barrel**
 
-4 Fences, 16 Wooden stairs, 18 wood planks build like this (hollow inside):
-
-![](https://dl.dropboxusercontent.com/u/16240159/Minecraft/Pictures/gr1.png)
-
+Use 5 Fences, 16 Wooden stairs, and 18 wood planks to build a barrel shape.
 Attach a Spigot (Fence) and a Sign that has "Barrel" written on the first Line:
 
-![](https://dl.dropboxusercontent.com/u/16240159/Minecraft/Pictures/gr2eng.png)
+![](http://i.imgur.com/lZaQka8.png)
 
 Message "Barrel created" should appear  
 You may remove the Sign from the Big Barrel after creating it.

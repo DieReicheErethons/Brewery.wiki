@@ -1,3 +1,14 @@
+### v1.7 <sub><sup>31.10.2018</sub></sup>
+* NEW: Support for **CraftBukkit/Spigot 1.13.x** and below
+  * Will automatically update the Config and Datafile for the correct version
+* FIXED: Now Showing correct Potion Colors again
+* NEW: Different Default configs for <= 1.12 and 1.13
+* NEW: Support for the Plugin Citadel
+* FIXED: Some Display Errors with the Distiller
+* FIXED: Integration into other Plugins updated
+* STILL: Support for all older Minecraft Versions
+
+
 ### v1.5 <sub><sup>28.06.2016</sub></sup>
 * NEW: Config Option for recipes to set the time for each Distill-run
 * NEW: "/brew create" now accepts a Player to give the Brew to, and @p in CommandBlocks

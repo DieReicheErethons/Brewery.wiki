@@ -2,8 +2,10 @@
 * NEW: Support for **CraftBukkit/Spigot 1.13.x** and below
   * Huge thanks to [@Sataniel98](https://github.com/Sataniel98) and [@ProgrammerDan](https://github.com/ProgrammerDan)!
   * Will automatically update the Config and Datafile for the correct version
+  * Uses the new Material names, and they have to be used in the config
 * FIXED: Now Showing correct Potion Colors again
 * NEW: Different Default configs for <= 1.12 and 1.13
+* NEW: Support Magma Block as Heat Source
 * NEW: Support for the Plugin Citadel
 * FIXED: Some Display Errors with the Distiller
 * FIXED: Integration into other Plugins updated

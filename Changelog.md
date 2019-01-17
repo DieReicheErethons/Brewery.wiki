@@ -1,3 +1,7 @@
+### v1.7 <sub><sup>17.01.2019</sub></sup>
+* FIXED: Fixed Error with newest WorldGuard 7.0
+* NEW: Added custom bStats Charts
+
 ### v1.7 <sub><sup>31.10.2018</sub></sup>
 * NEW: Support for **CraftBukkit/Spigot 1.13.x** and below
   * Huge thanks to [@Sataniel98](https://github.com/Sataniel98) and [@ProgrammerDan](https://github.com/ProgrammerDan)!

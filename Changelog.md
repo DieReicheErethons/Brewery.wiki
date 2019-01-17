@@ -1,4 +1,4 @@
-### v1.7 <sub><sup>17.01.2019</sub></sup>
+### v1.7.1 <sub><sup>17.01.2019</sub></sup>
 * FIXED: Fixed Error with newest WorldGuard 7.0
 * NEW: Added custom bStats Charts
 

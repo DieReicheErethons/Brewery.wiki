@@ -5,7 +5,7 @@ The somewhat difficult brewing process rewards you with a diversity of Potions, 
 Learn the art of brewing through fermenting, distilling and barrel aging on your Minecraft server. Experience how, from spring water and wheat, through hard work, a cool beer is created. Distill high-proof liquor, which gets that unique taste after some aging in oak barrels.
 Celebrate the biggest feasts you can imagine and always keep the cheerful athmosphere. Fill the taverns with laughter and loud music, while the drunkards scuffle on the streets.
 
-###Features
+### Features
 
 * Brew alcoholic Drinks, that actually can make you drunk
 * Drunk people will stagger, the chat is influenced, effects and more
@@ -17,7 +17,7 @@ Celebrate the biggest feasts you can imagine and always keep the cheerful athmos
 * Create your own Recipes including ingredients, properties and creation process
 * Configurable influence on the chat
 
-###More Information
+### More Information
 
 * [**Installation**](InstallationEN)  
 Steps needed for the Installation

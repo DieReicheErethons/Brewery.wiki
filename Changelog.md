@@ -3,6 +3,7 @@
 * FIXED: Error with UIDs in 1.14
 * FIXED: Potion Effect Durations in 1.14
 * FIXED: WorldGuard Support with FastAsyncWorldEdit
+* STILL: Support for all older Minecraft Versions
 
 ### v1.7.1 <sub><sup>17.01.2019</sub></sup>
 * FIXED: Fixed Error with newest WorldGuard 7.0

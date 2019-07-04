@@ -1,3 +1,9 @@
+### v1.7.2 <sub><sup>04.07.2019</sub></sup>
+* NEW: Support for **CraftBukkit/Spigot 1.14.x** and below
+* FIXED: Error with UIDs in 1.14
+* FIXED: Potion Effect Durations in 1.14
+* FIXED: WorldGuard Support with FastAsyncWorldEdit
+
 ### v1.7.1 <sub><sup>17.01.2019</sub></sup>
 * FIXED: Fixed Error with newest WorldGuard 7.0
 * NEW: Added custom bStats Charts

@@ -1,3 +1,15 @@
+### v1.8 <sub><sup>18.08.2019</sub></sup>
+* NEW: You can now use the new Minecraft Barrels for brewing!
+  * Will take 6 brews, compared to 9 of the small and 27 of the big barrel
+  * Configurable number of max brews in the Minecraft Barrel
+* NEW: Supports the Campfire as fire source under the cauldron
+* NEW: /brew ItemName command
+  * Shows the material name of an item, to use in a recipe
+* NEW: Can use RGB colors for brews in recipes
+* NEW: Barrels now make sounds when opening and closing in 1.14
+* NEW: Chinese language by Neubulae and kp06125
+* FIX: Don't load Chunks just to check a barrel
+
 ### v1.7.2 <sub><sup>04.07.2019</sub></sup>
 * NEW: Support for **CraftBukkit/Spigot 1.14.x** and below
 * FIXED: Error with UIDs in 1.14

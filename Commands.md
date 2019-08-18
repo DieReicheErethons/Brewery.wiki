@@ -51,7 +51,7 @@
     <td>Wakeup Remove [id]</td><td>Removes the Wakeup Point with [id]</td>
   </tr>
   <tr>
-    <td>Configname</td><td>Display the name of the item in your hand for use in recipes</td>
+    <td>ItemName</td><td>Display the name of the item in your hand for use in recipes</td>
   </tr>
   <tr>
     <td>Reload</td><td>Reload Config including Recipes</td>

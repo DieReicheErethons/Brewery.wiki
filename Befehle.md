@@ -48,7 +48,7 @@
     <td>/brew Wakeup Remove [id]</td><td>Entfernt den Aufwachpunkt mit der [id]</td>
   </tr>
   <tr>
-    <td>/brew Configname</td><td>Halte ein Item in der Hand um dessen Material herauszufinden. Dieses Material kann dann für ein Rezept benutzt werden</td>
+    <td>/brew ItemName</td><td>Halte ein Item in der Hand um dessen Material herauszufinden. Dieses Material kann dann für ein Rezept benutzt werden</td>
   </tr>
   <tr>
     <td>/brew Reload</td><td>Neuladen der Config mitsamt Rezepten</td>

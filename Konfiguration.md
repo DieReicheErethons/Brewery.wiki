@@ -4,7 +4,12 @@ Die Config.yml enthält:
 * Rezepte
 * Wörter
 
-Sie kann frei editiert werden und nach Belieben angepasst werden. Die Änderungen werden nach ausführen des Commands Reload oder nach einem Serverrestart übernommen
+**Wichtig** Im Ordner configs/de/ gibt es eine deutsche config. Beim ersten benutzen sollte die generierte config mit der deutschen ersetzt werden damit alle Funktionen für die Sprache richtig funktionieren.
+
+***
+
+
+Die config kann frei editiert werden und nach Belieben angepasst werden. Die Änderungen werden nach ausführen des Commands Reload oder nach einem Serverrestart übernommen
 
 Alle Teile der Config sind kommentiert. Die Kommentare enthalten Erklärungen und Beispiele.
 

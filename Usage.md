@@ -10,10 +10,10 @@ Depending on the Recipe, some Steps may not be needed, the following instruction
 
 Step one consists of Fermenting the fresh Ingredients.
 
-1. Place Cauldron over a Fire
+1. Place Cauldron over a Fire or other heat source
 2. Fill it with water
-3. Add Ingredients with a Rightclick
-4. Wait while they Ferment
+3. Add Ingredients with a rightclick
+4. Wait a few minutes while they ferment
 5. Fill in glass bottles
 
 ![](http://i.imgur.com/1Dcln19.png)
@@ -21,7 +21,7 @@ Step one consists of Fermenting the fresh Ingredients.
 Use a clock on a cauldron, if you want to know the time the ingredients have been fermenting.
 
 ### Distilling
-
+Some Recipes don't need distilling.
 1. Put the bottle with ferment into the brewing stand
 2. Put glowstone dust as filter on top into the brewing stand (The filter will not be consumed)
 
@@ -29,7 +29,14 @@ Use a clock on a cauldron, if you want to know the time the ingredients have bee
 
 ### Aging
 
-A barrel is needed for aging. It can be build in two ways:
+A barrel is needed for aging. 
+
+**Minecraft Barrel**
+
+Starting in 1.14 the Minecraft-Barrel can be used for aging of a few brews.
+Simply craft and place the barrel und put the brews inside.
+
+You can also build bigger barrels. They can be built in two ways:
 
 **Small barrel**
 
@@ -55,14 +62,13 @@ You may remove the Sign from the Big Barrel after creating it.
 ------
 
 
-The small Barrel is opened with a right click on the sign, the big barrel with a right click on the spigot (fence).
+Open the Barrel by clicking on it.
 
 Put the Bottles into the Barrels for aging.  
-Depending on the Recipe the Type of wood used may alter the quality of the aged Brew.
+Depending on the Recipe, the Type of wood used for building the barrel may alter the quality of the aged Brew.
+The small minecraft barrel is always of wood type oak.
 
-The Barrel should not be destroyed while aging, as it would leak after a short while.
-
-When breaking the Spigot, everything inside will be spit out.
+The Barrel should not be destroyed while aging, as it would leak the brews.
 
 ### Drinking
 

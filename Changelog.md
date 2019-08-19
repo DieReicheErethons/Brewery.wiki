@@ -1,3 +1,6 @@
+### v1.8.1 <sub><sup>19.08.2019</sub></sup>
+* FIX: Bug when breaking a barrel
+
 ### v1.8 <sub><sup>18.08.2019</sub></sup>
 * NEW: You can now use the new Minecraft Barrels for brewing!
   * Will take 6 brews, compared to 9 of the small and 27 of the big barrel

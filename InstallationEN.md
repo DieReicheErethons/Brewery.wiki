@@ -2,8 +2,7 @@
 * Optional: Set Permissions
 * Start the Server
 * Optional: Set Wakeup Points
- 
-The config.yml will be created at serverstart.
+* **Important**: for other languages: replace the config.yml in your Brewery folder with the right config for your language!
 
 ### Data.yml
 

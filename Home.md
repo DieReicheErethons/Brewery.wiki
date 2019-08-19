@@ -1,9 +1,9 @@
-Welcome to the Brewery wiki!
+**Welcome to the Brewery wiki!**
 
-**Choose a Language:**
+## **Choose a Language:**
 
-[**English**](wiki/Homepage)  
-[**Deutsch**](wiki/Hauptseite)
+### [**English**](wiki/Homepage)  
+### [**Deutsch**](wiki/Hauptseite)
 
 ***
 

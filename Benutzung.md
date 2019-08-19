@@ -10,32 +10,39 @@ Je nach Rezept sind einzelne Arbeitsschritte nicht nötig, diese Anleitung besch
 
 Schritt 1 besteht aus dem Gähren/Fermentieren der Zutaten.
 
-1. Cauldron über dem Feuer platzieren
+1. Kessel über Hitze (Feuer oder ähnliches) platzieren
 2. Mit Wasser füllen
 3. Zutaten mit Rechtsklick hinzugeben
-4. Gähren lassen
+4. Einige Minuten gähren lassen
 5. In Glasflaschen abfüllen
 
-Mit einer Uhr kann durch Rechtsklick auf einen Cauldron die Zeit abgelesen werden, die die Zutaten bereits gähren.
+Mit einer Uhr kann durch Rechtsklick auf einen Kessel die Zeit abgelesen werden, die die Zutaten bereits gähren.
 
 ### Destillieren
+Für manche Rezepte ist destillieren nicht nötig.
 
 1. Flasche mit Ferment in den Braustand
-2. Glowstone Staub als Filter oben in den Braustand (Der Filter wird nicht verbraucht)
+2. Glowstone-Staub als Filter oben in den Braustand (Der Filter wird nicht verbraucht)
 
-### Reifen
+### Reifung
 
-Für die Reifung ist ein Fass notwendig. Dieses kann auf zwei Arten gebaut werden.
+Für die Reifung ist ein Fass notwendig.
+
+**Minecraft Fass**
+
+Seit 1.14 kann man in Minecraft ein [Fass craften](https://minecraft-de.gamepedia.com/Fass). In diesem kann man auch ein paar Getränke reifen lassen. Einfach Fass platzieren und Getränke hineinlegen.
+
+Es gibt aber auch größere Fässer, diese können auf zwei Arten gebaut werden.
 
 **Kleines Fass**
 
 8 Holztreppen wie folgt anordnen:
 
-![](https://dl.dropboxusercontent.com/u/16240159/Minecraft/Pictures/kl1.png)
+![](https://imgur.com/Mspl5n6.png)
 
 Schild "Fass" rechts unten anbringen:
 
-![](https://dl.dropboxusercontent.com/u/16240159/Minecraft/Pictures/kl2.png)
+![](https://imgur.com/PESbhyf.png)
 
 Meldung "Fass wurde erfolgreich erstellt" sollte erscheinen
 
@@ -44,25 +51,24 @@ Meldung "Fass wurde erfolgreich erstellt" sollte erscheinen
 
 4 Zäune, 16 Holztreppen, 18 Holzplanken wie folgt anordnen (innen Hohl):
 
-![](https://dl.dropboxusercontent.com/u/16240159/Minecraft/Pictures/gr1.png)
+![](https://i.imgur.com/FOr7lN5.png)
 
 Zapfhahn (Zaun) und Schild "Fass" anbringen:
 
-![](https://dl.dropboxusercontent.com/u/16240159/Minecraft/Pictures/gr2.png)
+![](https://imgur.com/dg7eWAK.png)
 
 Meldung "Fass wurde erfolgreich erstellt" sollte erscheinen  
 Das Schild am großen Fass kann nach dem erstellen wieder entfernt werden.
 
 ------
 
-
-Das kleine Fass wird mit einem Rechtsklick auf das Schild geöffnet, das Große mit einem Rechtsklick auf den Zapfhahn (Zaun).
-
+Rechtsklick auf das Fass um dieses zu öffnen.  
 Dort hinein kommen nun die Flaschen zur Reifung.
 
-Je nach Rezept kann die Art des benutzten Holzes über die Qualität des gereiften Trankes entscheiden
+Je nach Rezept kann die Art des benutzten Holzes über die Qualität des gereiften Trankes entscheiden  
+Das Minecraft Fass ist immer vom Typ Eiche
 
-Das Fass sollte während der Reifung nicht kaputt gehen, da es sonst ausläuft (nach kurzer Zeit).
+Das Fass sollte während der Reifung nicht kaputt gehen, da es sonst ausläuft.
 
 Schlägt man den Zapfhahn mit einer Axt ab, so werden alle Getränke herausgeschleudert.
 

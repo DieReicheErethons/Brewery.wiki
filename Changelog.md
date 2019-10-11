@@ -1,3 +1,8 @@
+### v1.8.2 <sub><sup>11.10.2019</sub></sup>
+* FIX: Drinking Animation Bug when opening a barrel with Potion in hand in 1.14
+* FIX: Reapply Potion Effects even if the player has got them already
+* FIX: Rare crash when breaking Barrel with many players
+
 ### v1.8.1 <sub><sup>19.08.2019</sub></sup>
 * FIX: Bug when breaking a barrel
 

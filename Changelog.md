@@ -1,3 +1,6 @@
+### v2.0.1 <sub><sup>13.12.2019</sub></sup>
+* FIX: Error in converting Barrels from old version
+
 ### v2.0 <sub><sup>13.12.2019</sub></sup>
 * BIG: New Recipe Options with Custom Items
   * Define Custom Items in the config for recipes, using Name, Lore, Plugin and/or Material

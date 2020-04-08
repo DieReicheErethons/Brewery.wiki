@@ -3,7 +3,7 @@
     <th>Befehl</th><th>Beschreibung</th>
   </tr>
   <tr>
-    <td>/brew **...**</td><td></td>
+    <td>/brew ...</td><td></td>
   </tr>
   <tr>
     <td>Reload</td><td>Neuladen der Config mitsamt Rezepten</td>

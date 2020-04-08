@@ -6,31 +6,32 @@ The config.yml contains:
 * Recipes
 * Words
 
-It can be freely edited at will. The changes will be applied after the command reload or after a server restart.
+It can be freely edited at will. The changes will be applied after the command _reload_ or after a server restart.
 
 All parts of the config are commented. The comments contain descriptions and samples.
 
 The already existing Recipes, Words and Settings are also Samples to create additional, or your own Recipes etc.
-
-** Custom Items **
+#
+**Custom Items**  
 In this section you can define custom items to use in recipes further down.  
 You can either define items that are recognised by their Material, Custom Name or Lore.
-If matchAny: true, only one of the defined properties has to match the item, otherwise all properties have to match.
+If matchAny: true, only one of the defined properties has to match the item, otherwise all properties have to match.  
+#
 
-** Cauldron **
+**Cauldron**  
 In the Cauldron Section, you can define Cauldron-Recipes. These are used right after the first Brewing step, when taking the stuff out of the Cauldron with a Bottle. These are Base-Potions, not finished Brews yet.
 This basically only says what name and color the base potions of certain ingredients should have.
+#
 
-**Recipes**
-
-This Section contains the Recipes for the different Potions. Already existent Recipes may be edited and new ones can be added.
+**Recipes**  
+This Section contains the Recipes for the different Potions. Already existent Recipes may be edited and new ones can be added.  
 
 The Recipes can set all Properties of the created Potions and the Brewing process. If and how long they have to age, their color, distill-time and -runs, effects when drinking, amount of alcohol, commands, messages, etc. Left out entries will not be used, or use defaults values. If you for example leave out the amount of distillruns, the Potion will not need to be distilled.
 
-If you change the Name of a Recipe after already having brewed potions from it, those have to be Aged/Brewed further (thus updated) to receive the new name.
+If you change the Name of a Recipe after already having brewed potions from it, those have to be Aged/Brewed further (thus updated) to receive the new name.  
+#
 
-**Words**
-
+**Words**  
 Words are a list of words, sentences and letters that, according to the drunkeness of the player, may influence his Chat and change his Words. As sample every "a" may be changed into "b" etc.
 
 Using the descriptions and samples, Words can be changed, deleted and added here.

@@ -22,6 +22,9 @@ Celebrate the biggest feasts you can imagine and always keep the cheerful athmos
 * [**Installation**](InstallationEN)  
 Steps needed for the Installation
 
+* [**Usage**](Usage)  
+Brewing, Distilling, Aging and Drinking of Potions
+
 * [**Configuration**](Configuration)  
 The Settings and Recipes that can be found in the config.yml
 
@@ -30,6 +33,3 @@ Commands for Brewery
 
 * [**Permissions**](PermissionsEN)  
 Permissions for Brewery
-
-* [**Usage**](Usage)  
-Brewing, Distilling, Aging and Drinking of Potions

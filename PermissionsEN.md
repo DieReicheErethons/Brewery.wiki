@@ -14,6 +14,7 @@ The Group `brewery.user` is the default Group and given to all Players. Included
 | brewery.openbarrel | Allow to open all types of Barrels |
 | brewery.openbarrel.small | Allow to open small Barrels |
 | brewery.openbarrel.big | Allow to open big Barrels |
+| brewery.openbarrel.mc | Allow to open Minecraft Barrels |
 | brewery.cauldron.time | View the current Cooking time of a cauldron with a watch |
 | brewery.cauldron.insert | Add Ingredients to the Cauldron |
 | brewery.cauldron.fill | Fill a Bottle from a Cauldron with a brewery brew |
@@ -30,6 +31,7 @@ The Group `brewery.user` is the default Group and given to all Players. Included
 | **brewery.admin** | **Gives access to Every Command and most bypasses** | **Default for OP** |
 | _Everything from brewery.user_ |  |
 | _Everything from brewery.mod_ |  |
+| brewery.cmd.seal | Open the Brew Sealer by command | _cmd:_ `seal` |
 | brewery.cmd.info | Information about your own drunkeness | _cmd:_ `Info`
 | brewery.cmd.infoOther | Information about the drunkeness of [Player] | _cmd:_ `Info [Player]`
 | brewery.cmd.player | Set Player-values | _cmd:_ `[Player] *`

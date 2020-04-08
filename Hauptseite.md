@@ -23,6 +23,9 @@ Feiere die größten Feste, die du dir nur vorstellen kannst und sorge dafür, d
 * [**Installation**](Installation)  
 Die Schritte die zur Installation nötig sind
 
+* [**Benutzung**](Benutzung)  
+Brauen, Destillieren, Reifung und Trinken von Getränken
+
 * [**Konfiguration**](Konfiguration)  
 Die Einstellungen/Rezepte die in der Config.yml gefunden werden
 
@@ -31,6 +34,3 @@ Befehle für Brewery
 
 * [**Permissions**](Permissions)  
 Rechte für Brewery
-
-* [**Benutzung**](Benutzung)  
-Brauen, Destillieren, Reifung und Trinken von Getränken

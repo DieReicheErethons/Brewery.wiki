@@ -1,3 +1,17 @@
+### v2.1 <sub><sup>08.04.2020</sub></sup>
+* NEW: Brew Sealing Table
+  * Seal your Brews to make similar Brews exactly equal
+  * For better support in shop plugins
+  * Allows your sealed Brews to be sold and used in most shop plugins
+* NEW: Background loading for World-Data
+  * Extreme improvement in load times at server start and when loading worlds
+  * World-Data is split into a separate file: data.yml -> worlddata.yml
+  * Loaded data always merged in main thread & mutual exclusion of loading/saving
+* NEW: Sync Player Drunkeness Data across multiple Servers with MySQL
+* FIX: Error in Log with newer Version of MMOItems
+* FIX: Cauldron now starts properly at minute 0 and as intended takes longer until usable brews come out
+* FIX: Permission brewery.openbarrel.mc for the Minecraft Barrel
+
 ### v2.0.1 <sub><sup>13.12.2019</sub></sup>
 * FIX: Error in converting Barrels from old version
 

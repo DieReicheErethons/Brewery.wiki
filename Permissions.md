@@ -14,6 +14,7 @@ Die Gruppe `brewery.user` ist die Standard Gruppe und wird an alle Spieler verge
 | brewery.openbarrel | Öffnen von allen Arten von Fässern |
 | brewery.openbarrel.small | Öffnen von kleinen Fässern |
 | brewery.openbarrel.big | Öffnen von großen Fässern |
+| brewery.openbarrel.mc | Öffnen von Minecraft Fässern |
 | brewery.cauldron.time | Gährzeit des Bottichs mit einer Uhr ablesen |
 | brewery.cauldron.insert | Zutaten in einen Bottich geben |
 | brewery.cauldron.fill | Flaschen mit Brewery Sud vom Bottich abfüllen |
@@ -30,6 +31,7 @@ Die Gruppe `brewery.user` ist die Standard Gruppe und wird an alle Spieler verge
 | **brewery.admin** | **Zugriff auf jeden Befehl und den meisten Umgehungen** | **Standard für OP** |
 | _Alles aus brewery.user_ |  |
 | _Alles aus brewery.mod_ |  |
+| brewery.cmd.seal | Den Trankversiegler per Command öffnen | _cmd:_ `Seal` |
 | brewery.cmd.info | Informationen über die eigene Trunkenheit | _cmd:_ `Info`
 | brewery.cmd.infoOther | Informationen über Trunkenheit von [Spieler] | _cmd:_ `Info [Spieler]`
 | brewery.cmd.player | Setzen der Spielerwerte | _cmd:_ `[Spieler] *`

@@ -12,10 +12,10 @@
 ###  English:
 - **[Overview](Homepage)**
 - [Installation](InstallationEN)
+- **[Usage](Usage)**
 - [Configuration](Configuration)
 - [Commands](Commands)
 - [Permissions](PermissionsEN)
-- [Usage](Usage)
 
 
 ***
@@ -24,7 +24,7 @@
 ###  Deutsch:
 - **[Übersicht](Hauptseite)**
 - [Installation](Installation)
+- **[Benutzung](Benutzung)**
 - [Konfiguration](Konfiguration)
 - [Befehle](Befehle)
 - [Permissions](Permissions)
-- [Benutzung](Benutzung)

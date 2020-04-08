@@ -4,8 +4,6 @@ This new difficulty of brewing of the good stuff makes only sense, if the player
 
 Depending on the Recipe, some Steps may not be needed, the following instruction describes the common procedure of brewing.
 
-**Note:** These Potions should never be removed or copied using the creative mode. For that please use /br copy and /br delete
-
 ### Fermenting
 
 Step one consists of Fermenting the fresh Ingredients.
@@ -88,14 +86,6 @@ The Amount of Alcohol inside the Brew will be applied to the player when drinkin
 * When logging off, the player may have difficulties reaching his character, thus some loggins shortly after may be denied
 * After Overdrinking the player may faint (Disconnecting)
 
-### Getting Sober
-
-After drinking it takes a while until the alcohol is completely gone. During that time the alcohol level is steadily decreasing. Also it can be decreased through consuming of items defined in the config.
-
-* When logging off extremely drunk, it may happen that, if the player logs back in after a while, he may find himself at an completely unknown Place in the middle of nowhere having no idea how he got there.
-* But if he loggs back in after some hours or next morning, he will find himself at /home, again without any memories.
-* Also if the Alcohol was not of best quality, the player may face some bad type of hangover (slowness and hunger).
-
 ### Brew Sealing - for shop plugins
 
 You can just give your created Brews to other Players and they might even put them back into a Barrel to keep ageing them.
@@ -107,3 +97,11 @@ But most Shop-Plugins require sold items to be exactly equal and this is where s
 * Sealed Brews cannot be aged or modified any further and they don't show their details anymore 
 
 ![Brew Sealing Table recipe](https://zebradrive.de/index.php/s/aJXpWPjZAWnAvVE/download)
+
+### Getting Sober
+
+After drinking it takes a while until the alcohol is completely gone. During that time the alcohol level is steadily decreasing. Also it can be decreased through consuming of items defined in the config.
+
+* When logging off extremely drunk, it may happen that, if the player logs back in after a while, he may find himself at an completely unknown Place in the middle of nowhere having no idea how he got there.
+* But if he loggs back in after some hours or next morning, he will find himself at /home, again without any memories.
+* Also if the Alcohol was not of best quality, the player may face some bad type of hangover (slowness and hunger).

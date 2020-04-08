@@ -6,6 +6,9 @@
     <td>/brew ...</td><td></td>
   </tr>
   <tr>
+    <td>Reload</td><td>Reload Config including Recipes</td>
+  </tr>
+  <tr>
     <td>Info</td><td>Information about your own drunkenness </td>
   </tr>
   <tr>
@@ -46,9 +49,6 @@
   </tr>
   <tr>
     <td>Wakeup Remove [id]</td><td>Removes the Wakeup Point with [id]</td>
-  </tr>
-  <tr>
-    <td>Reload</td><td>Reload Config including Recipes</td>
   </tr>
   <tr>
     <td>Copy [Quantity]</td><td>Copies the potion in your hand including brew data. Optional you can specify the amount of copies</td>

@@ -4,8 +4,6 @@ Um ein sinnvolles Brauen der Getränke zu ermöglichen sollten die Spieler die g
 
 Je nach Rezept sind einzelne Arbeitsschritte nicht nötig, diese Anleitung beschreibt den allgemeinen Vorgang des Brauens.
 
-**Hinweis:** Tränke sollten nicht per Creative Mode entfernt oder kopiert werden. Dazu bitte /br copy und /br remove verwenden
-
 ### Gähren
 
 Schritt 1 besteht aus dem Gähren/Fermentieren der Zutaten.
@@ -16,6 +14,7 @@ Schritt 1 besteht aus dem Gähren/Fermentieren der Zutaten.
 4. Einige Minuten gähren lassen
 5. In Glasflaschen abfüllen
 
+![](http://i.imgur.com/1Dcln19.png)
 Mit einer Uhr kann durch Rechtsklick auf einen Kessel die Zeit abgelesen werden, die die Zutaten bereits gähren.
 
 ### Destillieren
@@ -23,6 +22,8 @@ Für manche Rezepte ist destillieren nicht nötig.
 
 1. Flasche mit Ferment in den Braustand
 2. Glowstone-Staub als Filter oben in den Braustand (Der Filter wird nicht verbraucht)
+
+![](http://i.imgur.com/RJKV9Xs.png)
 
 ### Reifung
 
@@ -85,6 +86,17 @@ Der Alkoholgehalt des Trankes wird beim trinken auf den Spieler übertragen. Je 
 * Hat er sehr viel getrunken, besteht die Wahrscheinlichkeit, dass er sich übergibt
 * Loggt der Spieler sich aus wird er Schwierigkeiten haben sich wieder ein zu loggen, da sein Charakter nicht reagiert
 * Trinkt er zu viel wird er in Ohnmacht fallen (Disconnect)
+
+### Trank Versiegelung - für Shop-Plugins
+
+Man kann natürlich gebraute Tränke einfach anderen Spielern geben oder an sie verkaufen. Und diese können sie sogar weiter reifen lassen wenn sie möchten. Doch für die meisten Shop-Plugins müssen die verkauften Items exakt gleich sein. Dafür kommt die Trank Versiegelung ins Spiel. Dabei wird sozusagen ein Siegel auf die Flasche angebracht. 
+
+* Um Brewery Tränke in Shop-Plugins zu verkaufen, solltest du sie mit dem Trankversiegler versiegeln.
+* Diesen kann man mit 2 Flaschen über 4 Brettern craften.
+* Ein Trank im Trankversiegler wird angegleicht, sodass er exakt der gleiche Trank ist wie andere die ähnlich gebraut wurden.
+* Versiegelte Tränke können nicht weiter gereift oder destilliert werden und zeigen keine Braudetails mehr an.
+
+![Brew Sealing Table recipe](https://zebradrive.de/index.php/s/aJXpWPjZAWnAvVE/download)
 
 ### Ausnüchtern
 

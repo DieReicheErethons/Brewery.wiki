@@ -1,6 +1,8 @@
 The config.yml contains:
 
 * Settings
+* Custom Items
+* Cauldron
 * Recipes
 * Words
 
@@ -10,13 +12,22 @@ All parts of the config are commented. The comments contain descriptions and sam
 
 The already existing Recipes, Words and Settings are also Samples to create additional, or your own Recipes etc.
 
+** Custom Items **
+In this section you can define custom items to use in recipes further down.  
+You can either define items that are recognised by their Material, Custom Name or Lore.
+If matchAny: true, only one of the defined properties has to match the item, otherwise all properties have to match.
+
+** Cauldron **
+In the Cauldron Section, you can define Cauldron-Recipes. These are used right after the first Brewing step, when taking the stuff out of the Cauldron with a Bottle. These are Base-Potions, not finished Brews yet.
+This basically only says what name and color the base potions of certain ingredients should have.
+
 **Recipes**
 
-This Section contains the Recipes for the different Potions. Already existent Recipes may be edited and new ones can be added. Make sure that you always add all used Ingredients into the category "cooked" below, to make them usable in Cauldrons.
+This Section contains the Recipes for the different Potions. Already existent Recipes may be edited and new ones can be added.
 
-The Recipes can set all Properties of the Potions that originate from them. If and how long they have to age, their color, effects when drinking, amount of alcohol, etc. Left out entries will not be used, or use defaults values. If you, as sample leave out the amount of distillruns, the Potion will not need to be distilled.
+The Recipes can set all Properties of the created Potions and the Brewing process. If and how long they have to age, their color, distill-time and -runs, effects when drinking, amount of alcohol, commands, messages, etc. Left out entries will not be used, or use defaults values. If you for example leave out the amount of distillruns, the Potion will not need to be distilled.
 
-If, after Brewing, the Name of a Recipe is changed, the Potion that has originated from it has to be Aged/Brewed further (thus updated) to receive the new name.
+If you change the Name of a Recipe after already having brewed potions from it, those have to be Aged/Brewed further (thus updated) to receive the new name.
 
 **Words**
 

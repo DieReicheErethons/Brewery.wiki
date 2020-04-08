@@ -6,6 +6,9 @@
     <td>/brew **...**</td><td></td>
   </tr>
   <tr>
+    <td>Reload</td><td>Neuladen der Config mitsamt Rezepten</td>
+  </tr>
+  <tr>
     <td>Info</td><td>Informationen über die eigene Trunkenheit</td>
   </tr>
   <tr>
@@ -46,9 +49,6 @@
   </tr>
   <tr>
     <td>ItemName</td><td>Halte ein Item in der Hand um dessen Material herauszufinden. Dieses Material kann dann für ein Rezept benutzt werden</td>
-  </tr>
-  <tr>
-    <td>Reload</td><td>Neuladen der Config mitsamt Rezepten</td>
   </tr>
   <tr>
     <td>Copy [Anzahl]</td><td>Kopiert den Trank in der Hand und alle zugehörigen Daten<br> Optional kann die Anzahl angegeben werden</td>

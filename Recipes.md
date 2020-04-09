@@ -12,7 +12,7 @@
 | Rum          | Lots of Sugar Cane         | Short           | Yes | Long<br>Oak            | IIII | +  |
 | Vodka        | A Sixth of a Stack Potatoes | Long           | Yes | No                     | III  | -  |
 | Mushroom Vodka | Potatoes, Mushrooms      | Very Long       | Yes | No                     | II' | +- |
-| Gin          | 9 Wheat<br>Some blue flowers<br>Apple | Short | Yes | No                    | III  |    |
+| Gin          | 9 Wheat<br>Some blue -flowers<br>Apple | Short | Yes | No                    | III  |    |
 | Tequila      | Some Cactus                | Long            | Yes | Long<br>Birch          | III  |    |
 | Absinthe     | Lots of Grass              | Short           | Yes | No                   | IIIII' | -  |
 | Green Absinthe | Lots of Grass<br>Another Greenish thing | Normal | Yes | No             | IIIIII | +- |

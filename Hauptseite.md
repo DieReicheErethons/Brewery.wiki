@@ -26,6 +26,9 @@ Die Schritte die zur Installation nötig sind
 * [**Benutzung**](Benutzung)  
 Brauen, Destillieren, Reifung und Trinken von Getränken
 
+* [**Rezepte**](Rezepte)  
+Rezepte die in Brewery enthalten sind
+
 * [**Konfiguration**](Konfiguration)  
 Die Einstellungen/Rezepte die in der Config.yml gefunden werden
 

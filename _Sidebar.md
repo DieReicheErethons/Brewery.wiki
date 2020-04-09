@@ -13,6 +13,7 @@
 - **[Overview](Homepage)**
 - [Installation](InstallationEN)
 - **[Usage](Usage)**
+- [Recipes](Recipes)
 - [Configuration](Configuration)
 - [Commands](Commands)
 - [Permissions](PermissionsEN)
@@ -25,6 +26,7 @@
 - **[Übersicht](Hauptseite)**
 - [Installation](Installation)
 - **[Benutzung](Benutzung)**
+- [Rezepte](Rezepte)
 - [Konfiguration](Konfiguration)
 - [Befehle](Befehle)
 - [Permissions](Permissions)

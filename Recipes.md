@@ -1,3 +1,11 @@
+These are the default recipes, included in Brewery.  
+These can and should be changed in the config, or new ones added, to make it harder to brew certain drinks.
+
+Some recipes are more difficult to master, others rather easy. Thats also why some of the recipes here are kept a bit more vague.  
+
+***
+
+
 | Recipe       | Ingredients                | Boiling Time | Distilling | Ageing/Wood | Alc | Effects |
 |-------------|-------------|-----|-----|-----|-----|---|
 | Beer         | 6 Wheat                    | 8 Minutes       | No  | 3 Years<br>Any         | I    |    |
@@ -20,15 +28,3 @@
 | Coffee       | Lots of Cocoa Beans<br>2 Milk Buckets | Short | No | No                     |      | ++ |
 | Eggnog      | 5 Eggs<br>A little sugar<br>1 Milk Bucket | Short | No | Short<br>Any          | I'   |    |
 
-
-5 I
-9 I'
-12 II
-16 II'
-20 III
-24 III'
-28 IIII
-33 IIII'
-37 IIIII
-41 IIIII'
-46 IIIIII

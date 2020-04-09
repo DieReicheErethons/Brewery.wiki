@@ -25,6 +25,9 @@ Steps needed for the Installation
 * [**Usage**](Usage)  
 Brewing, Distilling, Aging and Drinking of Potions
 
+* [**Recipes**](Recipes)
+Recipes that are included in Brewery
+
 * [**Configuration**](Configuration)  
 The Settings and Recipes that can be found in the config.yml
 

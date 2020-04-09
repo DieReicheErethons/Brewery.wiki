@@ -25,7 +25,7 @@ Steps needed for the Installation
 * [**Usage**](Usage)  
 Brewing, Distilling, Aging and Drinking of Potions
 
-* [**Recipes**](Recipes)
+* [**Recipes**](Recipes)  
 Recipes that are included in Brewery
 
 * [**Configuration**](Configuration)  

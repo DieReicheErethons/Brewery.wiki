@@ -61,7 +61,7 @@ Zapfhahn (Zaun) und Schild "Fass" anbringen:
 ![](https://imgur.com/dg7eWAK.png)
 
 Meldung "Fass wurde erfolgreich erstellt" sollte erscheinen  
-Das Schild am großen Fass kann nach dem erstellen wieder entfernt werden.
+**Das Schild am großen Fass kann nach dem erstellen wieder entfernt werden.**
 
 ------
 

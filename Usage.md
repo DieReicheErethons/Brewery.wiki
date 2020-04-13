@@ -61,7 +61,7 @@ Attach a Spigot (Fence) and a Sign that has "Barrel" written on the first Line:
 ![](http://i.imgur.com/lZaQka8.png)
 
 Message "Barrel created" should appear  
-You may remove the Sign from the Big Barrel after creating it.
+**You may remove the Sign from the Big Barrel after creating it.**
 
 ------
 

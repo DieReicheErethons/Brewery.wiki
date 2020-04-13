@@ -1,3 +1,11 @@
+### v2.1.1 <sub><sup>13.04.2020</sub></sup>
+* NEW: Support Custom Model Data in Recipes
+* NEW: Added Config option to disable MC-Barrel aging
+* NEW: Added Config option to disable Async Data loading
+* FIX: Async Load Exception on 1.12.2 and lower
+* FIX: Using Bottles like Honey Bottles on cauldron now gives back the empty bottle
+* FIX: Placeholders for the Player and Server Commands
+
 ### v2.1 <sub><sup>08.04.2020</sub></sup>
 * NEW: Brew Sealing Table
   * Seal your Brews to make similar Brews exactly equal

@@ -96,7 +96,8 @@ Man kann natürlich gebraute Tränke einfach anderen Spielern geben oder an sie 
 * Ein Trank im Trankversiegler wird angegleicht, sodass er exakt der gleiche Trank ist wie andere die ähnlich gebraut wurden.
 * Versiegelte Tränke können nicht weiter gereift oder destilliert werden und zeigen keine Braudetails mehr an.
 
-![Brew Sealing Table recipe](https://zebradrive.de/index.php/s/aJXpWPjZAWnAvVE/download)
+![Brew Sealing Table recipe](https://zebradrive.de/index.php/s/aJXpWPjZAWnAvVE/download)  
+_Erst ab 1.14 und höher. Auf 1.13 nur /brew seal_
 
 ### Ausnüchtern
 

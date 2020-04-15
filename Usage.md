@@ -94,7 +94,8 @@ But most Shop-Plugins require sold items to be exactly equal and this is where s
 * Putting a Brew into the Sealing table will equalise it, making it equal to other Brews that have been brewed similarly.
 * Sealed Brews cannot be aged or modified any further and they don't show their details anymore 
 
-![Brew Sealing Table recipe](https://zebradrive.de/index.php/s/aJXpWPjZAWnAvVE/download)
+![Brew Sealing Table recipe](https://zebradrive.de/index.php/s/aJXpWPjZAWnAvVE/download)  
+_Only available on 1.14 and up. Use /brew seal on 1.13._
 
 ### Getting Sober
 

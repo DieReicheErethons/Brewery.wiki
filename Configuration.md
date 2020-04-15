@@ -35,3 +35,7 @@ If you change the Name of a Recipe after already having brewed potions from it, 
 Words are a list of words, sentences and letters that, according to the drunkeness of the player, may influence his Chat and change his Words. As sample every "a" may be changed into "b" etc.
 
 Using the descriptions and samples, Words can be changed, deleted and added here.
+
+### Change Item Textures
+Here is an example Resource Pack that changes the Potion with Custom Model Data 557 to a Beer Glass  
+[Download Resourcepack](https://zebradrive.de/index.php/s/hLuDo3sdFUmo6Od)

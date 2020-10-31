@@ -1,3 +1,8 @@
+### v2.1.2 <sub><sup>31.10.2020</sub></sup>
+* NEW: 1.16 Item definitions: Use Soul Fire for Cauldron etc.
+* FIX: Alc Lore not updating properly in 1.16
+* FIX: Check all Blocks for Barrels when retracting Piston
+
 ### v2.1.1 <sub><sup>13.04.2020</sub></sup>
 * NEW: Support Custom Model Data in Recipes
 * NEW: Added Config option to disable MC-Barrel aging

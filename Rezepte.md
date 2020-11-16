@@ -7,7 +7,7 @@ Manche Rezepte sind etwas schwerer zu perfektionieren, andere ganz leicht. Daher
 ***
 
 
-| Rezept       | Zutaten                   | Siedezeit  | Destillieren | Reifen/Holz         | Alc | Effekte |
+| Rezept       | Zutaten                   | Siedezeit  | Destillieren | Fassreifen/Holz         | Alc | Effekte |
 |-------------|-------------|-----|-----|-----|-----|---|
 | Bier         | 6 Wheat                    | 8 Minuten       | Nein  | 3 Jahre<br>Egal         | I    |    |
 | Weißbier     | 3 Wheat                    | 8 Minuten       | Nein  | 2 Jahre<br>Birch       | I    |    |
@@ -21,10 +21,10 @@ Manche Rezepte sind etwas schwerer zu perfektionieren, andere ganz leicht. Daher
 | Rum          | Viel Sugar Cane            | Kurz            | Ja    | Lange<br>Oak            | IIII | +  |
 | Vodka        | Ein sechstel Stack Potatoes | Lang           | Ja    | Nein                     | III  | -  |
 | Pilzvodka    | Potatoes, Mushrooms        | Sehr Lange      | Ja    | Nein                     | II'  | +- |
-| Gin          | 9 Wheat<br>Ein paar blaue -Blumen<br>Apple | Kurz | Ja | Nein                   | III  |    |
+| Gin          | 9 Wheat<br>Ein paar blaue Blumen<br>Apple | Kurz | Ja | Nein                   | III  |    |
 | Tequila      | Etwas Cactus                | Lange          | Ja    | Lange<br>Birch          | III  |    |
 | Absinth      | Viel Grass                 | Kurz            | Ja    | Nein                    | IIIII' | -  |
-| Grüner Absinth | Viel Grass<br>Another Greenish thing | Normal | Ja | Nein                    | IIIIII | +- |
+| Grüner Absinth | Viel Grass<br>Noch etwas grünliches | Normal | Ja | Nein                    | IIIIII | +- |
 | Kartoffel-Suppe | 5 Potatoes<br>Etwas Grass   | Kurz        | Nein  | Nein                     |      | +  |
 | Kaffee       | Viel Cocoa Beans<br>2 Milk Buckets | Kurz    | Nein  | Nein                     |      | ++ |
 | Eierlikör    | 5 Eggs<br>Ein bisschen sugar<br>1 Milk Bucket | Kurz | Nein | Kurz<br>Egal      | I'   |    |

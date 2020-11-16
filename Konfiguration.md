@@ -6,7 +6,7 @@ Die Config.yml enthält:
 * Rezepte
 * Wörter
 
-### Wichtig  
+# Wichtig  
 **Im Ordner configs/de/ gibt es eine deutsche config. Beim ersten benutzen sollte die generierte config mit der deutschen ersetzt werden damit alle Funktionen für die Sprache richtig funktionieren.**
 
 ***
@@ -38,3 +38,7 @@ Werden im Nachhinein Rezepte umbenannt, bekommen vorhandene Tränke des Rezeptes
 Die Wörter sind eine Auflistung von Worten, Sätzen und Buchstaben, die je nach Alkoholisierung des Spielers seinen Chat beeinflussen und dort Wörter verändern. So kann z.B. jedes "a" in ein "b" geändert werden.
 
 Auch hier können anhand der Erklärungen und Beispiele bestehende "Wörter" verändert oder hinzugefügt werden.
+
+### Texturen der Tränke ändern
+Hier ist ein Beispiel Resource Pack, dass alle Tränke mit der Custom Model Data 557 in ein Bierglas ändert  
+[Resourcepack Download](https://zebradrive.de/index.php/s/hLuDo3sdFUmo6Od)

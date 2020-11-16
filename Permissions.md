@@ -39,6 +39,10 @@ Die Gruppe `brewery.user` ist die Standard Gruppe und wird an alle Spieler verge
 | brewery.cmd.copy | Kopieren von Tränken per Command | _cmd:_ `Copy`
 | brewery.cmd.delete | Entfernen von Tränken per Command | _cmd:_ `Delete`
 | brewery.cmd.create | Erstellen von Tränken per Command | _cmd:_ `Create`
+| brewery.cmd.drink | Simuliert trinken eines Rezeptes per Command | _cmd:_ `Drink`
+| brewery.cmd.drinkOther | Lässt andere Spieler ein Rezept per Command trinken | _cmd:_ `Drink`
+| brewery.cmd.puke | Bringt dich zum erbrechen per Command | _cmd:_ `Puke`
+| brewery.cmd.pukeOther | Bringt andere Spieler zum erbrechen per Command | _cmd:_ `Puke`
 | brewery.cmd.persist | Trank persistent machen | _cmd:_ `Persist`
 | brewery.cmd.static | Trank unveränderlich machen | _cmd:_ `Static`
 | brewery.cmd.reload | Config neuladen | _cmd:_ `Reload`

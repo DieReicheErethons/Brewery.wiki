@@ -29,7 +29,7 @@ Some Recipes don't need distilling.
 
 A barrel is needed for aging. 
 
-**Minecraft Barrel**
+**Minecraft Barrel** | _6 Slots_
 
 Starting in 1.14 the [Minecraft-Barrel](https://minecraft.gamepedia.com/Barrel) can be used for aging of a few brews.
 Simply craft and place the barrel und put the brews inside.
@@ -38,7 +38,7 @@ Simply craft and place the barrel und put the brews inside.
 
 You can also build bigger barrels. They can be built in two ways:
 
-**Small barrel**
+**Small barrel** | _9 Slots_
 
 Use 8 wooden stairs to build a barrel shape.
 
@@ -51,7 +51,7 @@ Place a Sign on the lower right side and write "Barrel" in the upper Line:
 Message "Barrel created" should appear.
 
 
-**Big barrel**
+**Big barrel** | _27 Slots_
 
 Use 5 Fences, 16 Wooden stairs, and 18 wood planks to build a barrel shape.
 Attach a Spigot (Fence) and a Sign that has "Barrel" written on the first Line:

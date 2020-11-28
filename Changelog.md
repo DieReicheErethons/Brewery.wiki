@@ -18,6 +18,7 @@
 * NEW: Plugin support:
   * BlockLocker for Barrel locking
   * Towny for Barrel protection
+* NEW: Russian and Spanish language
 * FIX: Sometimes all Brews turned Murky or Ruined
 * FIX: Lag when unloading a world
 * FIX: Create Command not finding all recipe names

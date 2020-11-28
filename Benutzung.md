@@ -66,12 +66,11 @@ Meldung "Fass wurde erfolgreich erstellt" sollte erscheinen
 ------
 
 Rechtsklick auf das Fass um dieses zu öffnen.  
-Dort hinein kommen nun die Flaschen zur Reifung.
+* Dort hinein kommen nun die Flaschen zur Reifung.  
+* Jeden Minecraft Tag reifen die Tränke ein Jahr
 
-Je nach Rezept kann die Art des benutzten Holzes über die Qualität des gereiften Trankes entscheiden  
-Das Minecraft Fass ist immer vom Typ Eiche
-
-Das Fass sollte während der Reifung nicht kaputt gehen, da es sonst ausläuft.
+* Je nach Rezept kann die Art des benutzten Holzes über die Qualität des gereiften Trankes entscheiden  
+* Das Minecraft-Fass ist immer vom Typ Eiche
 
 Schlägt man den Zapfhahn mit einer Axt ab, so werden alle Getränke herausgeschleudert.
 

@@ -29,15 +29,15 @@ Für manche Rezepte ist destillieren nicht nötig.
 
 Für die Reifung ist ein Fass notwendig.
 
-**Minecraft Fass**
+**Minecraft Fass** | _6 Plätze_
 
-Seit 1.14 kann man in Minecraft ein [Fass craften](https://minecraft-de.gamepedia.com/Fass). In diesem kann man auch ein paar Getränke reifen lassen. Einfach Fass platzieren und Getränke hineinlegen.
+Seit 1.14 kann man in Minecraft ein [Fass craften](https://minecraft-de.gamepedia.com/Fass). In diesem kann man auch ein paar Getränke reifen lassen. Einfach Fass platzieren und Getränke hineinlegen.  
 
 ![](https://gamepedia.cursecdn.com/minecraft_de_gamepedia/thumb/3/33/Fass.png/150px-Fass.png?version=ed8bc982279530ea46dac7b932ec1b86)
 
 Es gibt aber auch größere Fässer, diese können auf zwei Arten gebaut werden.
 
-**Kleines Fass**
+**Kleines Fass** | _9 Plätze_
 
 8 Holztreppen wie folgt anordnen:
 
@@ -50,7 +50,7 @@ Schild "Fass" rechts unten anbringen:
 Meldung "Fass wurde erfolgreich erstellt" sollte erscheinen
 
 
-**Großes Fass**
+**Großes Fass** | _27 Plätze_
 
 4 Zäune, 16 Holztreppen, 18 Holzplanken wie folgt anordnen (innen Hohl):
 

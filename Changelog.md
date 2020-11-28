@@ -16,11 +16,11 @@
   * Set Different Commands depending on Quality
   * Support new crimson and warped planks for barrels
 * NEW: Plugin support:
-  * BlockLocker
+  * BlockLocker for Barrel locking
   * Towny for Barrel protection
+* FIX: Sometimes all Brews turned Murky or Ruined
 * FIX: Lag when unloading a world
 * FIX: Create Command not finding all recipe names
-* FIX: Sometimes all Brews turned Murky or Ruined
 * FIX: Bugfixes, with the distiller and others
 
 ### v2.1.2 <sub><sup>31.10.2020</sub></sup>

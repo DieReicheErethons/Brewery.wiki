@@ -66,11 +66,12 @@ Message "Barrel created" should appear
 
 Open the Barrel by clicking on it.
 
-Put the Bottles into the Barrels for aging.  
-Depending on the Recipe, the Type of wood used for building the barrel may alter the quality of the aged Brew.
-The small minecraft barrel is always of wood type oak.
+* Put the Bottles into the Barrels for aging.  
+* For every Minecraft Day, the brews will age a year.  
+* Depending on the Recipe, the Type of wood used for building the barrel may alter the quality of the aged Brew.
+* The Minecraft-barrel is always of wood type oak.
 
-The Barrel should not be destroyed while aging, as it would leak the brews.
+
 
 ### Drinking
 

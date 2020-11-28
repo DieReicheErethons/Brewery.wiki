@@ -1,3 +1,28 @@
+### v3.0 <sub><sup>28.11.2020</sub></sup>
+* NEW: Action Bar graph to show drunkeness
+  * Shown when drinking a Brew
+  * And setting drunkeness by command
+* NEW: Colored Particles from boiling Cauldrons
+  * Different Colors depending on Recipe and Boiling Time
+  * Easier timing of recipes, just see when it changes color
+  * Better to keep track of lots of boiling Cauldrons
+  * Color and time configurable
+* NEW: Commands:
+  * Drink - Simulate player drinking a brew
+  * Puke - Make player puke
+* NEW: Config options:
+  * Chest System for better Barrel protection [disabled by default]
+  * How strong stumbling is when drunk
+  * Set Different Commands depending on Quality
+  * Support new crimson and warped planks for barrels
+* NEW: Plugin support:
+  * BlockLocker
+  * Towny for Barrel protection
+* FIX: Lag when unloading a world
+* FIX: Create Command not finding all recipe names
+* FIX: Sometimes all Brews turned Murky or Ruined
+* FIX: Bugfixes, with the distiller and others
+
 ### v2.1.2 <sub><sup>31.10.2020</sub></sup>
 * NEW: 1.16 Item definitions: Use Soul Fire for Cauldron etc.
 * FIX: Alc Lore not updating properly in 1.16

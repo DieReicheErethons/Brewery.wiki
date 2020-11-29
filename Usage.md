@@ -96,6 +96,8 @@ Open the Barrel by clicking on it.
   * Residence
   * And many others. For "Residence" and if your plugin doensn't work with Brewery, enable `useVirtualChestPerms: true` in the config
   
+  For scripts, or to implement support for Barrels, the [BarrelAccessEvent](https://github.com/DieReicheErethons/Brewery/blob/master/src/com/dre/brewery/api/events/barrel/BarrelAccessEvent.java) from Brewery can be used.
+
 </details>
 
 

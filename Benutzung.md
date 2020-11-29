@@ -74,6 +74,36 @@ Rechtsklick auf das Fass um dieses zu öffnen.
 
 Schlägt man den Zapfhahn mit einer Axt ab, so werden alle Getränke herausgeschleudert.
 
+
+### Fass für andere Spieler abschließen
+
+<details>
+  
+  Fässer können durch verschiedenen Plugins abgeschlossen und geschützt werden.
+
+  Zum Abschließen können verwendet werden:
+  * [LWC Extended](https://www.spigotmc.org/resources/lwc-extended.69551/)  
+    Einfach /cprivate auf das Schild vom Fass
+  * [BlockLocker](https://www.spigotmc.org/resources/blocklocker.3268/)  
+    Beim erstellen des Fasses, in die erste Zeile `[private]` und auf die letzte Zeile `Fass` auf das Schild schreiben
+
+
+  Unterstützte Regions protection plugins:
+  * WorldGuard
+  * GriefPrevention
+  * Towny
+  * GMInventories
+  * Landlord
+  * ProtectionStones
+  * ClaimChunk
+  * Residence
+  * Und viele andere. Für "Residence" und plugins die Fässer nicht schützten, kann die Option `useVirtualChestPerms: true` in der config aktiviert werden
+  
+  Für Scripts, oder um Unterstützung einzubauen, kann das [BarrelAccessEvent](https://github.com/DieReicheErethons/Brewery/blob/master/src/com/dre/brewery/api/events/barrel/BarrelAccessEvent.java) von Brewery verwendet werden
+
+</details>
+
+
 ### Trinken
 
 Der Alkoholgehalt des Trankes wird beim trinken auf den Spieler übertragen. Je nach Qualität hat dies verschiedene Auswirkungen.

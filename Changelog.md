@@ -1,3 +1,16 @@
+### v3.1 <sub><sup>15.06.2021</sub></sup>
+* NEW: Full Support for Minecraft 1.17
+* NEW: Permission to set
+   * how much certain players are affected by alcohol
+   * how quickly players naturally reduce drunkeness
+* NEW: Recipes can now reduce drunkeness (negative alcohol)
+* NEW: Pour your ruined Brews into a Hopper to get the glass bottle back
+* FIX: Allow recipes to use Crimson and Warped Barrels
+* FIX: Newer versions of MMOItems, Slimefun
+* FIX: Config option enableWake was always active
+* STILL: supporting Minecraft down to 1.8
+
+
 ### v3.0 <sub><sup>28.11.2020</sub></sup>
 * NEW: Action Bar graph to show drunkeness
   * Shown when drinking a Brew

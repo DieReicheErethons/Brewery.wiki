@@ -32,7 +32,7 @@ A barrel is needed for aging.
 **Minecraft Barrel** | _6 Slots_
 
 Starting in 1.14 the [Minecraft-Barrel](https://minecraft.gamepedia.com/Barrel) can be used for aging of a few brews.
-Simply craft and place the barrel und put the brews inside.
+Simply craft and place the barrel and put the brews inside.
 
 ![](https://gamepedia.cursecdn.com/minecraft_de_gamepedia/thumb/3/33/Fass.png/150px-Fass.png?version=ed8bc982279530ea46dac7b932ec1b86)
 

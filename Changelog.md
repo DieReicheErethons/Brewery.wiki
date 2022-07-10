@@ -1,3 +1,7 @@
+### v3.1.1 <sub><sup>10.07.2022</sub></sup>
+* NEW: Support for Minecraft 1.19 and Mangrove wood in Barrels
+* FIX: Slimefun and ExoticGarden support
+
 ### v3.1 <sub><sup>15.06.2021</sub></sup>
 * NEW: Full Support for Minecraft 1.17
 * NEW: Permission to set

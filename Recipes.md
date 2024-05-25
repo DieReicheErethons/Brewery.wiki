@@ -11,7 +11,7 @@ Some recipes are more difficult to master, others rather easy. Thats also why so
 | Beer         | 6 Wheat                    | 8 Minutes       | No  | 3 Years<br>Any         | I    |    |
 | Wheatbeer    | 3 Wheat                    | 8 Minutes       | No  | 2 Years<br>Birch       | I    |    |
 | Darkbeer     | 6 Wheat                    | 8 Minutes       | No  | 3 times Beer<br>Dark Oak | I'   |    |
-| Red Wine     | 5 Sweet Berries            | 5 Minutes       | No  | Very Long<br>Any       | I'   |    |
+| Red Wine     | 5 Sweet Berries            | 5 Minutes       | No  | Short<br>Any       | I'   |    |
 | Mead         | 6 Sugar Cane               | 3 Minutes       | No  | 4 Years<br>Oak         | I'   |    |
 | Apple Mead   | 6 Sugar Cane<br>Apple      | Similar to Mead | No  | 4 Years<br>Oak         | II   | +  |
 | Apple Cider  | Lots of Apple              | 7/8 Minutes     | No  | 3 Years<br>Any         | I'   |    |

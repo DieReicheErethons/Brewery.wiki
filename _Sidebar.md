@@ -9,6 +9,8 @@
 
 ***
 
+###  Руский:
+- [Рецепты](Recipes[RU])
 ###  English:
 - **[Overview](Homepage)**
 - [Installation](InstallationEN)

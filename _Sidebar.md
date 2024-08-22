@@ -10,7 +10,7 @@
 ***
 
 ###  Руский:
-- [Рецепты](Recipes[RU])
+- [Рецепты](Рецепты)
 ###  English:
 - **[Overview](Homepage)**
 - [Installation](InstallationEN)
